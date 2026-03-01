@@ -1,0 +1,32 @@
+# Ignore les fichiers système
+.DS_Store
+Thumbs.db
+
+# Ignorer les fichiers de cache
+*.log
+*.cache
+
+# Ignorer les uploads (images, médias)
+uploads/
+uploads/*
+
+# Ignorer les plugins téléchargés depuis WordPress.org
+plugins/
+plugins/*
+
+# Mais garder tes plugins personnalisés
+!plugins/mon-plugin-personnalise/
+
+# Ignorer les thèmes téléchargés depuis WordPress.org
+themes/
+themes/*
+
+# Mais garder tes thèmes personnalisés
+!themes/mon-theme-personnalise/
+
+# Ignorer les fichiers temporaires
+*.tmp
+*.bak
+
+# Ignorer les fichiers de configuration locaux
+wp-config-local.php
