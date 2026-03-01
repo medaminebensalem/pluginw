@@ -15,7 +15,7 @@ plugins/
 plugins/*
 
 # Mais garder tes plugins personnalisés
-!plugins/mon-plugin-personnalise/
+!plugins/myplugin/
 
 # Ignorer les thèmes téléchargés depuis WordPress.org
 themes/
